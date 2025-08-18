@@ -525,3 +525,178 @@ Start importing Assets/materiales/pisoMetal.mat using Guid(4cff3689413ef4702947f
  -> (artifact id: 'b0d6d7d6e1af4c6d04c84d8a0bf9b9b8') in 0.232343 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 813.163313 seconds.
+  path: Assets/materiales/vidrioidk.mat
+  artifactKey: Guid(077536a3c04c7446a9cbf977567720ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/materiales/vidrioidk.mat using Guid(077536a3c04c7446a9cbf977567720ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '00b53895b68670337d13959ad13c358f') in 0.932270 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+Thread 0x178347000 may have been prematurely finalized
+- Loaded All Assemblies, in  0.477 seconds
+Native extension for OSXStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.872 seconds
+Domain Reload Profiling: 1350ms
+	BeginReloadAssembly (253ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (137ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (148ms)
+		LoadAssemblies (207ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (17ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (872ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (294ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (36ms)
+			ProcessInitializeOnLoadAttributes (238ms)
+			ProcessInitializeOnLoadMethodAttributes (12ms)
+			AfterProcessingInitializeOnLoad (1ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+Refreshing native plugins compatible for Editor in 0.91 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3225 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (28.7 KB). Loaded Objects now: 3756.
+Memory consumption went from 149.4 MB to 149.4 MB.
+Total: 3.017750 ms (FindLiveObjects: 0.155416 ms CreateObjectMapping: 0.050042 ms MarkObjects: 2.765250 ms  DeleteObjects: 0.045375 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/ArrowMove.cs: 52981b91222d666ee054ae28b9d78e8e -> 37dd36453c9fefc0e488093e5b580b6f
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: 3918e3fc78b5a79bad01e8451be0beb8 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: d8f88f5b38f169727af5b8817299bf50 -> e0ed494decdb8b23333d8429577dd81f
+========================================================================
+Received Import Request.
+  Time since last request: 767.742471 seconds.
+  path: Assets/3d/CardboardBox/_Textures/CardboardBox_LP_lambert1_MetallicSmoothness.png
+  artifactKey: Guid(70144189dec2a46acb86f8a6093a72ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/CardboardBox/_Textures/CardboardBox_LP_lambert1_MetallicSmoothness.png using Guid(70144189dec2a46acb86f8a6093a72ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ad9c93f66f7ff97fa7ca412e299843d1') in 0.225815 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 134.964123 seconds.
+  path: Assets/3d/metal-wire-shelf/textures/Shelf01_alb.png
+  artifactKey: Guid(e86d6eb8948e24ed1959f09f33941ac3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/metal-wire-shelf/textures/Shelf01_alb.png using Guid(e86d6eb8948e24ed1959f09f33941ac3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'bb971a4597889252a334e184ef939331') in 0.068440 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1186.172348 seconds.
+  path: Assets/3d/laptop-box/laptop-box.tif
+  artifactKey: Guid(0b70dbd3049d5401f9f79296ff7f9774) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/laptop-box/laptop-box.tif using Guid(0b70dbd3049d5401f9f79296ff7f9774) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c47377f1730a6c28af3c96bd26fbbbb4') in 0.086209 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 59.350792 seconds.
+  path: Assets/3d/textures/cardboard_box_set_lpNormalsMap.tga.png
+  artifactKey: Guid(81878dbef81fd4e75ad4f1f8dba2e915) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures/cardboard_box_set_lpNormalsMap.tga.png using Guid(81878dbef81fd4e75ad4f1f8dba2e915) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '3e6217a255d751a8dd848b2b6fcc9f77') in 0.053431 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/3d/textures/cardboard_box_set_lpSpecularMap.tga.png
+  artifactKey: Guid(423ce13d979fe44678063f309e0b591d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures/cardboard_box_set_lpSpecularMap.tga.png using Guid(423ce13d979fe44678063f309e0b591d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '385e6ae3dfba104f156d9ec9b19077ac') in 0.013201 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 205.549529 seconds.
+  path: Assets/3d/Cardboard_box_textures/Cardboard_box_texture_Height.jpg
+  artifactKey: Guid(3a3d4900c914b4c4eae2ec5cabffab23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/Cardboard_box_textures/Cardboard_box_texture_Height.jpg using Guid(3a3d4900c914b4c4eae2ec5cabffab23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '88693b6d134c34c4e041e07bc294f9eb') in 0.091914 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/3d/Cardboard_box_textures/Cardboard_box_texture_Metallic.jpg
+  artifactKey: Guid(bf1d232ec7f744ba3a2b34578e458297) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/Cardboard_box_textures/Cardboard_box_texture_Metallic.jpg using Guid(bf1d232ec7f744ba3a2b34578e458297) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd1609baba6c29ce28a8f94864c41b456') in 0.010190 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000145 seconds.
+  path: Assets/3d/Cardboard_box_textures/Cardboard_box_texture_Roughness.jpg
+  artifactKey: Guid(37f51c676f1f14d47b5b586294b7ba35) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/Cardboard_box_textures/Cardboard_box_texture_Roughness.jpg using Guid(37f51c676f1f14d47b5b586294b7ba35) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd7ec26a57f1d1ada7f930fa5df8df0d3') in 0.013797 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 166.695384 seconds.
+  path: Assets/3d/cajaPIEL_LP.prefab
+  artifactKey: Guid(b1779dee4a6e141ee881d97f3a450d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/cajaPIEL_LP.prefab using Guid(b1779dee4a6e141ee881d97f3a450d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '3f5d8b2e8c587c402f13b8ddcc803412') in 0.888915 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/3d/Shelf01.prefab
+  artifactKey: Guid(c898063194e2042d294547e1670e4ef1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/Shelf01.prefab using Guid(c898063194e2042d294547e1670e4ef1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '6299dafdde0ea901e086db129568239e') in 0.096859 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
