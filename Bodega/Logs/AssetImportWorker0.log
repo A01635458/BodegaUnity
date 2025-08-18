@@ -1554,3 +1554,52 @@ Start importing Assets/3d/Cardboard_box.prefab using Guid(9acef9f2127bb425ea7ae4
  -> (artifact id: 'fb6c3600b621e4180ebc4fc49bc0a9c6') in 0.050808 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 321.051952 seconds.
+  path: Assets/3d/textures 1
+  artifactKey: Guid(60059099887cc4d5dad3d13fb13a54f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures 1 using Guid(60059099887cc4d5dad3d13fb13a54f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '767136b5334fbea719f45645a455a672') in 0.003855 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2.365357 seconds.
+  path: Assets/3d/textures 1/Cardboard_boxes_1_BaseColor.png
+  artifactKey: Guid(c52bc90db65214993998549319022025) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures 1/Cardboard_boxes_1_BaseColor.png using Guid(c52bc90db65214993998549319022025) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'a06c7adbd5a0db2c397f164fd664cf92') in 0.097167 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000190 seconds.
+  path: Assets/3d/textures 1/Cardboard_boxes_1_Roughness.png
+  artifactKey: Guid(89123528b40e543fd9f655c8e9026587) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures 1/Cardboard_boxes_1_Roughness.png using Guid(89123528b40e543fd9f655c8e9026587) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'bf2ee78fc8c3f784ea6fb83e8a828401') in 0.014730 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 6.650218 seconds.
+  path: Assets/3d/textures 1/New Material.mat
+  artifactKey: Guid(c31c5d2e023664607a2cd9963947d5af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures 1/New Material.mat using Guid(c31c5d2e023664607a2cd9963947d5af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ad38cafa448532088e5fdf0f4aa07bfc') in 0.021157 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 56.163635 seconds.
+  path: Assets/3d/Showcase_CB_boxes.prefab
+  artifactKey: Guid(339298807816f49c6bcb7b0b4ade9514) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/Showcase_CB_boxes.prefab using Guid(339298807816f49c6bcb7b0b4ade9514) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'a32afb73bfa5caba8cbb2099c5901631') in 0.085160 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 110

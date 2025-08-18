@@ -700,3 +700,33 @@ Start importing Assets/3d/Shelf01.prefab using Guid(c898063194e2042d294547e1670e
  -> (artifact id: '6299dafdde0ea901e086db129568239e') in 0.096859 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 323.472318 seconds.
+  path: Assets/3d/textures 1/Cardboard_boxes_1_Normal.png
+  artifactKey: Guid(b9fd5a07dbf2d4c6db009c89352c7273) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures 1/Cardboard_boxes_1_Normal.png using Guid(b9fd5a07dbf2d4c6db009c89352c7273) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '1ee3c5fe1d76d94964e206443346dc06') in 0.095977 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/3d/textures 1/Cardboard_boxes_1l_Metallic.png
+  artifactKey: Guid(1ff842ae87ca9428da99afdf22f6a67b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures 1/Cardboard_boxes_1l_Metallic.png using Guid(1ff842ae87ca9428da99afdf22f6a67b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '705714c048b7f96338aecacbe40bf20b') in 0.008420 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000158 seconds.
+  path: Assets/3d/textures 1/internal_ground_ao_texture.jpeg
+  artifactKey: Guid(3741d8dec9c67478099705a59ea586f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/textures 1/internal_ground_ao_texture.jpeg using Guid(3741d8dec9c67478099705a59ea586f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '1b803ab048f454699d5b146208122561') in 0.012193 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
