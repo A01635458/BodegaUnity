@@ -1307,3 +1307,57 @@ Start importing Assets/Scenes/SampleScene.unity using Guid(9fc0d4010bbf28b459407
  -> (artifact id: 'b0cf2f01af42d1ca403240207d6adf2f') in 0.025794 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 191.377684 seconds.
+  path: Assets/3d/free-fire-forklift-truck/pallettruck.fbx
+  artifactKey: Guid(1e18251997b1b47a89ae477228ba051b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/3d/free-fire-forklift-truck/pallettruck.fbx using Guid(1e18251997b1b47a89ae477228ba051b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '1075e0bbfc1bd04c17716a6853bbce6f') in 0.347896 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 66
+========================================================================
+Received Import Request.
+  Time since last request: 0.672311 seconds.
+  path: Assets/3d/free-fire-forklift-truck/pallettruck.fbx
+  artifactKey: Guid(1e18251997b1b47a89ae477228ba051b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/3d/free-fire-forklift-truck/pallettruck.fbx using Guid(1e18251997b1b47a89ae477228ba051b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'f9536ac66db2b1ccc30739a2aced0038') in 0.066715 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 66
+========================================================================
+Received Import Request.
+  Time since last request: 19.640623 seconds.
+  path: Assets/3d/Free Fire  Forklift Truck .fbx
+  artifactKey: Guid(b2925eee0c23e4b94bd3c1be6a4af301) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/3d/Free Fire  Forklift Truck .fbx using Guid(b2925eee0c23e4b94bd3c1be6a4af301) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'b87746a356f4c3f74d26ad13aedba307') in 0.038507 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
